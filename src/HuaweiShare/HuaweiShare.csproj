@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>HuaweiShare.Program</StartupObject>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\ShareIconTaskbar.ico</ApplicationIcon>
+    <AssemblyName>HuaweiShare</AssemblyName>
+    <RootNamespace>HuaweiShare</RootNamespace>
+    <Version>1.2.1</Version>
+    <AssemblyVersion>1.2.1.0</AssemblyVersion>
+    <FileVersion>1.2.1.0</FileVersion>
+    <Product>HWShare</Product>
+    <AssemblyTitle>HWShare</AssemblyTitle>
+    <Company>HWShare</Company>
+    <Description>HWShare · 华为设备局域网双向文件互传</Description>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishSingleFile>false</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ShareIcon.ico" />
+    <Resource Include="Assets\ShareIcon.png" />
+    <Resource Include="Assets\DevicePhone.png" />
+    <Resource Include="Assets\DeviceTablet.png" />
+    <Resource Include="Assets\ShareIconTaskbar.ico" />
+  </ItemGroup>
+</Project>
+

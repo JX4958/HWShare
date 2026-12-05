@@ -1,0 +1,4 @@
+LIBRARY HuaweiShareShell
+EXPORTS
+    DllCanUnloadNow PRIVATE
+    DllGetClassObject PRIVATE

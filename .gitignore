@@ -1,0 +1,38 @@
+# Build outputs
+bin/
+obj/
+build/
+release/
+shell/build/
+
+# Generated shell payload
+shell/package/HuaweiShare.exe
+shell/package/HuaweiShareShell.dll
+
+# Native intermediate files
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Installers and packages
+*.exe
+*.msix
+*.appx
+*.msixbundle
+
+# Secrets: protocol identity and code-signing certificate
+*.pfx
+*.cer
+*.pem
+*.key
+
+# IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# Logs
+*.log
